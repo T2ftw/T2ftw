@@ -51,10 +51,9 @@ This is where most of my energy is going right now:
 
 | What | Why |
 |---|---|
-| **JavaScript (deepening)** | Moving from syntax to actually thinking in JS |
 | **React** | My entry point into modern front-end development |
 | **Advanced DSA** | Trees, Graphs, Dynamic Programming |
-| **Web Development (full-stack direction)** | Building things that actually work end to end |
+| **Web Development (full-stack direction)** | Building things that actually work end to end and focusing on backend|
 
 I practice on **LeetCode** and **GeeksforGeeks** regularly — not because I enjoy grinding, but because I've seen how much it sharpens the way I think through problems.
 
@@ -118,7 +117,7 @@ I practice on **LeetCode** and **GeeksforGeeks** regularly — not because I enj
 2026 - Late   ──▶  HTML · CSS · Bootstrap · Web fundamentals
                    First browser projects
 
-2026 - Now    ──▶  JavaScript (advancing) · React · Advanced DSA
+2026 - Now    ──▶  React · Advanced DSA
                    Full-stack direction · Game dev exploration
 ```
 
