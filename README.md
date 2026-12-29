@@ -88,6 +88,8 @@ I practice on **LeetCode** and **GeeksforGeeks** regularly — not because I enj
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
 
 
 
@@ -163,13 +165,11 @@ Beyond the grind, here's what genuinely excites me:
 
 I'm always open to learning from others, collaborating on projects, or just talking code.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kshitij-pandey-5a285131b)
 &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO-LINK)
 &nbsp;
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-1c2128?style=flat&logo=github&logoColor=white)](https://github.com/T2ftw)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kshitij042007@gmail.com)
 
 ---
 
