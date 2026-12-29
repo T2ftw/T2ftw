@@ -88,7 +88,7 @@ I practice on **LeetCode** and **GeeksforGeeks** regularly — not because I enj
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-![MongoDB](https://shields.io)
+
 
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
