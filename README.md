@@ -134,7 +134,7 @@ Beyond the grind, here's what genuinely excites me:
 
 ![Kshitij's GitHub Stats](https://github-readme-stats.vercel.app/api?username=T2ftw&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=T2ftw&layout=compact&theme=github_dark&hide_border=true)
+
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=T2ftw&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
 
