@@ -6,9 +6,6 @@
 
 *Building the foundation. One concept, one project, one problem at a time.*
 
-[![GitHub followers](https://img.shields.io/github/followers/T2ftw?style=flat&color=0969da&labelColor=1c2128&label=GitHub+Followers)](https://github.com/T2ftw)
-&nbsp;
-[![Profile Views](https://komarev.com/ghpvc/?username=T2ftw&style=flat&color=0969da&labelColor=1c2128)](https://github.com/T2ftw)
 
 </div>
 
@@ -91,6 +88,9 @@ I practice on **LeetCode** and **GeeksforGeeks** regularly — not because I enj
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+![MongoDB](https://shields.io)
+
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 
@@ -131,7 +131,6 @@ I'm not trying to rush the journey. I'm trying to build something real.
 - **Medium-term** — Become a confident full-stack developer with a portfolio that shows real projects
 - **Long-term** — Contribute to meaningful software, explore game development seriously, and keep growing as an engineer
 
-I don't just want to get a job. I want to become someone who builds things that matter.
 
 ---
 
